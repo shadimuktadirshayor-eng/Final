@@ -1,0 +1,6 @@
+{
+  "name": "Staff & Reporter Management System (SRMS)",
+  "description": "Internal Staff, Reporter, HR, Attendance, Leave, ID Card & Live QR Verification Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
